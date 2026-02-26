@@ -1,0 +1,269 @@
+/* Colour Palette
+White: #FFFFFF
+Beige: #C5BCAB
+Ivory: #EBEBE0
+Blue: #63B4C9
+Brown: #4C3639
+*/
+
+/* || Main Structure */
+
+body {
+  margin: 0;
+  background-color: #EBEBE0;
+}
+
+header {
+  width: 100%;
+  text-align: center;
+  padding: 10px 0;
+}
+
+header h1 {
+  margin: 0 0 10px 0;
+  font-size: 2em;
+  color: #222;
+}
+
+main {
+  width: 80%;
+  margin: 30px auto;
+  background-color: #C5BCAB;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+}
+
+section {
+  background-color: #f1f1f1;
+  width: 50%;
+  margin: 10px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+section p {
+  text-align: center;
+}
+
+.featureimg {
+  width: 100%;
+  display: block;
+}
+
+footer {
+  font-size: smaller;
+  text-align: center;
+  padding: 14px;
+  color: #333;
+}
+
+/* || Typography */
+
+@font-face {
+  font-family: SEGOEUI;
+  src: url("../fonts/SEGOEUI.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: SEGOEUI, arial, sans-serif;
+}
+
+/* || Navigation */
+
+nav {
+  width: 100%;
+  padding: 14px 0;
+  text-align: center;
+  background-color: #63B4C9;
+  box-sizing: border-box;
+}
+
+ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+li {
+  display: inline-block;
+}
+
+a {
+  text-decoration: none;
+  padding: 10px 30px;
+  font-variant: small-caps;
+  font-size: 0.95em;
+  letter-spacing: 1px;
+}
+
+a:link    { color: #FFFFFF; }
+a:visited { color: #EBEBE0; }
+a:hover   { color: #4C3639; text-shadow: 2px 2px 2px rgba(0,0,0,0.3); }
+a:active  { color: #4C3639; font-weight: bold; }
+
+/* || Zoom Effect - Homepage */
+
+.zoom {
+  overflow: hidden;
+}
+
+.zoom img {
+  transition: transform 0.5s ease;
+  width: 100%;
+  display: block;
+}
+
+.zoom:hover img {
+  transform: scale(1.15);
+}
+
+/* || Greyscale Transition - Menu page */
+
+.menu-img {
+  width: 100%;
+  display: block;
+  filter: grayscale(100%);
+  transition: filter 0.5s ease;
+}
+
+.menu-img:hover {
+  filter: grayscale(0%);
+}
+
+/* Menu page - sections only hold images, no extra padding feel */
+.menu-section {
+  width: 33%;
+  padding: 10px;
+  margin: 10px;
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* || Contact Page */
+
+.contact-section-left {
+  width: 50%;
+  margin: 10px;
+  padding: 20px 30px;
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.contact-section-right {
+  width: 50%;
+  margin: 10px;
+  padding: 20px;
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.contact-section-right p {
+  text-align: center;
+  font-size: 0.9em;
+  line-height: 1.6;
+  color: #333;
+}
+
+.contact-intro {
+  color: #63B4C9;
+  font-size: 1em;
+  margin-bottom: 20px;
+}
+
+form label {
+  display: block;
+  font-size: 0.9em;
+  color: #4C3639;
+  margin-bottom: 4px;
+  margin-top: 14px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  font-family: SEGOEUI, arial, sans-serif;
+  font-size: 0.9em;
+  background-color: #fff;
+  box-sizing: border-box;
+  color: #aaa;
+}
+
+form input[type="text"]::placeholder,
+form input[type="email"]::placeholder,
+form textarea::placeholder {
+  color: #bbb;
+}
+
+.radio-group {
+  margin: 8px 0;
+}
+
+.radio-group label {
+  display: inline;
+  margin-left: 6px;
+  font-weight: normal;
+  color: #333;
+  margin-top: 0;
+}
+
+.radio-group input[type="radio"] {
+  width: auto;
+}
+
+.radio-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+form textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+form input[type="submit"],
+form button[type="submit"] {
+  margin-top: 16px;
+  padding: 6px 20px;
+  background-color: #f1f1f1;
+  color: #333;
+  border: 1px solid #aaa;
+  font-family: SEGOEUI, arial, sans-serif;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+form input[type="submit"]:hover,
+form button[type="submit"]:hover {
+  background-color: #63B4C9;
+  color: #fff;
+  border-color: #63B4C9;
+}
+
+video {
+  width: 100%;
+  display: block;
+  border: 1px solid #ccc;
+  margin-bottom: 14px;
+}
+
+.favourite-question {
+  color: #63B4C9;
+  font-size: 0.95em;
+  margin-top: 16px;
+  margin-bottom: 6px;
+}
+
